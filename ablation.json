@@ -1,0 +1,51 @@
+{
+  "version": "s3.0.1",
+  "hash": "9b40fd0b",
+  "source": "7eb4219795705aa3937dfba7b2d77a3a66e9b210b69eb98c9e3811f022eed987",
+  "perOpponent": {
+    "brawler": {
+      "win": 48,
+      "loss": 2,
+      "draw": 0
+    },
+    "holder": {
+      "win": 50,
+      "loss": 0,
+      "draw": 0
+    },
+    "hunter": {
+      "win": 43,
+      "loss": 7,
+      "draw": 0
+    },
+    "random": {
+      "win": 44,
+      "loss": 6,
+      "draw": 0
+    }
+  },
+  "byFamily": {
+    "bridge": {
+      "win": 54,
+      "loss": 2,
+      "draw": 0
+    },
+    "nature": {
+      "win": 117,
+      "loss": 11,
+      "draw": 0
+    },
+    "city": {
+      "win": 14,
+      "loss": 2,
+      "draw": 0
+    }
+  },
+  "games": 200,
+  "verified": 200,
+  "blocked": 1605,
+  "livingTicks": 1178620,
+  "refusals": {
+    "fire/aim": 208
+  }
+}
